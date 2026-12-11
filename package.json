@@ -63,7 +63,7 @@
   "devDependencies": {
     "@deepseek-ai/cordis": "4.0.5",
     "@deepseek-ai/dsh-tools": "0.2.1-rc.2",
-    "@types/node": "24.19.2",
+    "@types/node": "26.6.11",
     "@types/react": "18.3.31",
     "@types/react-dom": "18.3.7",
     "@types/react-test-renderer": "18.3.1",
