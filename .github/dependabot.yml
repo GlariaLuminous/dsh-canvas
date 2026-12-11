@@ -15,6 +15,9 @@ updates:
         update-types:
           - "version-update:semver-minor"
           - "version-update:semver-major"
+      # 运行时是 Node 22，类型定义跟着主版本走会漂移到 Node 26 的 API
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
       # 测试渲染器/类型必须与 react 主版本一致，等整体迁到 React 19 再升
       - dependency-name: "react"
         update-types: ["version-update:semver-major"]
